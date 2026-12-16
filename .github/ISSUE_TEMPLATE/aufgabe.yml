@@ -1,6 +1,7 @@
 name: Aufgabe
 description: Konkrete Arbeit ohne neues Feature (Technik, Inhalte, Organisation)
 type: Task
+projects: ["finflow-io/1"]
 body:
   - type: textarea
     id: ziel

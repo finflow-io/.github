@@ -1,6 +1,7 @@
 name: Feature
 description: Neue Funktion oder Verbesserung für finflow
 type: Feature
+projects: ["finflow-io/1"]
 body:
   - type: textarea
     id: nutzen
