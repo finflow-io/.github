@@ -16,13 +16,13 @@ body:
       label: Bereich
       multiple: true
       options:
-        - API
+        - Backend und Schnittstelle (API)
         - Web-App
         - Website
-        - iOS
-        - Desktop
-        - Services
-        - Infra
+        - iOS-App
+        - Laufwerk und Desktop-Apps
+        - Hintergrunddienste
+        - Infrastruktur
     validations:
       required: true
   - type: textarea
