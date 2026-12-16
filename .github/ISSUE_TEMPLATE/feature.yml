@@ -1,0 +1,48 @@
+name: Feature
+description: Neue Funktion oder Verbesserung für finflow
+type: Feature
+body:
+  - type: textarea
+    id: nutzen
+    attributes:
+      label: Problem und Nutzen
+      description: Welches Problem löst das Feature, für wen, und was ändert sich für die Nutzer?
+    validations:
+      required: true
+  - type: dropdown
+    id: bereich
+    attributes:
+      label: Bereich
+      multiple: true
+      options:
+        - API
+        - Web-App
+        - Website
+        - iOS
+        - Desktop
+        - Services
+        - Infra
+    validations:
+      required: true
+  - type: textarea
+    id: abnahme
+    attributes:
+      label: Abnahmekriterien
+      description: Woran erkennen wir, dass das Feature fertig ist? Eine Zeile je Kriterium.
+      value: |
+        - [ ] 
+    validations:
+      required: true
+  - type: textarea
+    id: hinweise
+    attributes:
+      label: Hinweise, Entwürfe, Links
+      description: Screenshots, Figma-Links, betroffene Integrationen, offene Fragen
+  - type: checkboxes
+    id: kommunikation
+    attributes:
+      label: Kommunikation nach dem Livegang
+      options:
+        - label: Feature-Seite auf finflow.io
+        - label: Blogartikel
+        - label: Newsletter-Erwähnung

@@ -1,0 +1,32 @@
+name: Aufgabe
+description: Konkrete Arbeit ohne neues Feature (Technik, Inhalte, Organisation)
+type: Task
+body:
+  - type: textarea
+    id: ziel
+    attributes:
+      label: Ziel
+    validations:
+      required: true
+  - type: textarea
+    id: erledigt
+    attributes:
+      label: Erledigt, wenn
+      value: |
+        - [ ] 
+    validations:
+      required: true
+  - type: dropdown
+    id: bereich
+    attributes:
+      label: Bereich
+      multiple: true
+      options:
+        - API
+        - Web-App
+        - Website
+        - iOS
+        - Desktop
+        - Services
+        - Infra
+        - Organisation

@@ -1,0 +1,56 @@
+name: Bug
+description: Etwas funktioniert nicht wie erwartet
+type: Bug
+body:
+  - type: textarea
+    id: ist
+    attributes:
+      label: Was passiert?
+    validations:
+      required: true
+  - type: textarea
+    id: soll
+    attributes:
+      label: Was sollte passieren?
+    validations:
+      required: true
+  - type: textarea
+    id: schritte
+    attributes:
+      label: Schritte zum Nachstellen
+      value: |
+        1. 
+    validations:
+      required: true
+  - type: dropdown
+    id: bereich
+    attributes:
+      label: Bereich
+      multiple: true
+      options:
+        - API
+        - Web-App
+        - Website
+        - iOS
+        - Desktop
+        - Services
+        - Infra
+    validations:
+      required: true
+  - type: dropdown
+    id: umgebung
+    attributes:
+      label: Umgebung
+      multiple: true
+      options:
+        - Live
+        - Staging / dev
+        - Server .63
+        - iOS TestFlight
+    validations:
+      required: true
+  - type: textarea
+    id: belege
+    attributes:
+      label: Screenshots, Fehlermeldungen, Logs
+      description: Keine Passwörter, Tokens oder Kundendaten einfügen.
